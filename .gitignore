@@ -31,3 +31,6 @@ build/
 
 ### VS Code ###
 .vscode/
+.metadata/
+*.zip
+sts-4.32.0.RELEASE/
